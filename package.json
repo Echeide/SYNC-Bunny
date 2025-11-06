@@ -1,0 +1,18 @@
+{
+  "name": "quizfun_sync",
+  "version": "1.0.0",
+  "description": "Servicio de sincronización de la carpeta uploads con Bunny.net Storage",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "sync:once": "SYNC_RUN_ONCE=true node src/index.js",
+    "test": "echo \"No hay pruebas definidas\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

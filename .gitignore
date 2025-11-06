@@ -1,0 +1,5 @@
+/uploads/
+.bunny-sync-state.json
+node_modules/
+.env
+
